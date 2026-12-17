@@ -13,7 +13,7 @@
 | Tool | Details |
 |---|---|
 | Operating System | Windows 11, 64-bit |
-| Visual Studio Code | Version 1.151.0 |
+| Visual Studio Code | Version 1.144.0 |
 | CodeZero Extension | Version 2.3.4 |
 | Version Control System | Git |
 | Git Version | 2.55.0.windows.5 |
