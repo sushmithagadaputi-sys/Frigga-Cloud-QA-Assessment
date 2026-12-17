@@ -23,7 +23,6 @@
 | Programming Language | Python |
 | Testing Repository | Flask |
 
-*Note: The exact CodeZero extension version should be added from the installed extension details.*
 
 ## 3. Environment Setup Steps
 
