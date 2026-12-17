@@ -1,31 +1,38 @@
-
 # CodeZero Test Cases
 
-| Test Case ID | Test Scenario | Expected Result | Status |
-|---|---|---|---|
-| TC001 | Verify CodeZero installation | Extension opens successfully | Pass |
-| TC002 | Verify CodeZero sign-in | User signs in successfully | Pass |
-| TC003 | Verify Git repository cloning | Repository clones successfully | Pass |
-| TC004 | Analyze repository structure | Main folders and files are identified | Pass |
-| TC005 | Identify application entry point | Entry point is identified correctly | Pass |
-| TC006 | Analyze Flask application routing | Routes and URL mappings are explained | Pass |
-| TC007 | Analyze URL rule registration | add_url_rule() is explained | Pass |
-| TC008 | Analyze 404 error handling | Default 404 handling is explained | Pass |
-| TC009 | Test configuration analysis | Pytest configuration, test directory and conftest.py are identified | Pass |
-| TC010 | Pytest fixtures analysis | Important fixtures, purposes, scopes and usage are identified | Pass |
-| TC011 | Flask Blueprints analysis | Blueprint definitions, registrations and associated routes are identified | Pass |
-| TC012 | Flask request lifecycle analysis | Request handling, URL dispatch, response generation and context cleanup are explained | Pass |
-| TC013 | Flask error handling analysis | HTTP exceptions, custom handlers and 400/404/500 responses are identified | Pass |
-| TC014 | Flask request and response handling | Request processing, request data access, response creation, status codes and headers are identified | Pass |
-| TC015 | Flask middleware and WSGI handling | WSGI interface, middleware integration, environment processing and response generation are identified | Pass |
-| TC016 | Flask session management | Session creation, data storage, cookie configuration, security and cleanup are identified | Pass |
-| TC017 | Flask configuration management | Configuration initialization, loading, environment-specific settings and application behavior are identified | Pass |
-| TC018 | Flask logging and debugging | Logging configuration, application events, error handling and debugging mechanisms are identified | Pass |
-| TC019 | Flask template rendering | Jinja2 configuration, template loading, rendering functions, context data and template inheritance are identified | Pass |
-| TC020 | Flask Blueprint registration and management | Blueprint creation, registration, URL prefixes, endpoint names and modular routing are identified | Pass |
-| TC021 | Flask URL routing and endpoint mapping | URL rules, endpoint mapping, dynamic parameters and HTTP methods are identified | Pass |
-| TC022 | Flask URL building analysis | url_for(), endpoint mapping, dynamic parameters, query parameters and URL building errors are identified | Pass |
-| TC023 | Flask request and response handling | Request objects, HTTP methods, response generation, status codes, headers and JSON responses are identified | Pass |
-| TC024 | Flask middleware and request lifecycle | WSGI middleware, request hooks, application contexts, teardown hooks and response handling are identified | Pass |
-| TC025 | Flask session management analysis | Session creation, session data storage, cookies, secret key protection and session cleanup are identified | Pass |
-| TC026 | Flask flash messages analysis | flash(), get_flashed_messages(), session storage, message categories and template access are identified | Pass |
+| Test Case ID | Test Scenario | Preconditions | Test Steps | Expected Result | Actual Result | Status |
+|---|---|---|---|---|---|---|
+| TC001 | Verify CodeZero installation | VS Code installed; internet available | Open Extensions; search CodeZero; install the extension | Extension installs and opens successfully | Extension was installed and became available in VS Code | Pass |
+| TC002 | Verify CodeZero sign-in | Extension installed; account available | Open CodeZero; start sign-in; complete authentication | User signs in and accesses the dashboard | Authentication completed and dashboard became accessible | Pass |
+| TC003 | Repository understanding | Flask repository opened; CodeZero authenticated | Ask CodeZero to explain repository structure; compare directories with Explorer | Important folders and files are identified accurately | CodeZero explained the structure; visible folders were checked in Explorer | Pass |
+| TC004 | File and function investigation | Flask repository opened | Ask for important files and functions; open the suggested source files; compare results | Relevant files, classes and functions are identified accurately | Identified `__main__.py`, `cli.py` and `app.py`; selected references were checked | Pass |
+| TC005 | Cross-file investigation | Flask repository opened | Ask about request processing; inspect `wsgi_app`, `full_dispatch_request` and `dispatch_request` in source | Relationships between functions are explained accurately | The functions were located and checked in `src/flask/app.py` | Pass |
+| TC006 | URL rule registration analysis | Flask repository opened | Ask CodeZero about `add_url_rule`; locate its definition in source | URL registration and endpoint mapping are explained correctly | Definition was located in `src/flask/sansio/app.py` | Pass |
+| TC007 | Repeated question consistency | CodeZero available; same question can be repeated | Ask the same repository question twice; compare responses | Responses should remain consistent and factually aligned | A repeated question produced a similar response | Pass |
+| TC008 | 404 error handling analysis | Flask repository opened | Ask how Flask handles 404 errors; inspect the cited source references | CodeZero explains default and custom 404 handling accurately | CodeZero provided an explanation; full source verification remains incomplete | Blocked |
+| TC009 | Test configuration analysis | Flask repository opened | Ask CodeZero about pytest configuration; inspect the relevant configuration files | Correct test configuration and test locations are identified | CodeZero provided a configuration analysis; independent source verification is pending | Blocked |
+| TC010 | Pytest fixtures analysis | Flask repository opened | Ask about pytest fixtures, scopes and usage; inspect the referenced fixtures | Fixture names, purposes and scopes are explained accurately | CodeZero provided a fixture analysis; independent verification is pending | Blocked |
+| TC011 | Flask Blueprint analysis | Flask repository opened | Ask about Blueprint definitions and registration; inspect relevant source | Blueprint definitions and registration are explained correctly | CodeZero provided an explanation; independent verification is pending | Blocked |
+| TC012 | Request lifecycle analysis | Flask repository opened | Ask CodeZero to explain the request lifecycle; compare with source | Request handling, dispatch and response generation are explained accurately | CodeZero provided a request lifecycle explanation; independent verification is pending | Blocked |
+| TC013 | Error handling analysis | Flask repository opened | Ask about HTTP exceptions and custom error handlers; inspect source | Error handling and response behaviour are explained accurately | CodeZero provided an error-handling explanation; independent verification is pending | Blocked |
+| TC014 | Request and response handling | Flask repository opened | Ask about request data, response creation, status codes and headers | Request and response handling are explained accurately | CodeZero provided an explanation; independent verification is pending | Blocked |
+| TC015 | Middleware and WSGI handling | Flask repository opened | Ask about WSGI and middleware; inspect relevant source | Middleware and WSGI responsibilities are explained accurately | CodeZero provided an explanation; independent verification is pending | Blocked |
+| TC016 | Session management | Flask repository opened | Ask about session creation, storage and cookies; inspect source | Session management is explained accurately | CodeZero provided a session explanation; independent verification is pending | Blocked |
+| TC017 | Configuration management | Flask repository opened | Ask about configuration loading and environment-specific settings | Configuration behaviour is explained accurately | CodeZero provided a configuration explanation; independent verification is pending | Blocked |
+| TC018 | Logging and debugging | Flask repository opened | Ask about logging, application events and debugging | Relevant logging and debugging mechanisms are identified | CodeZero provided an explanation; independent verification is pending | Blocked |
+| TC019 | Template rendering | Flask repository opened | Ask about Jinja2, template loading and rendering | Template rendering behaviour is explained accurately | CodeZero provided a template-rendering explanation; independent verification is pending | Blocked |
+| TC020 | Blueprint registration and management | Flask repository opened | Ask about Blueprint creation, registration and URL prefixes | Blueprint management is explained accurately | CodeZero provided an explanation; independent verification is pending | Blocked |
+| TC021 | URL routing and endpoint mapping | Flask repository opened | Ask about URL rules, endpoints and HTTP methods | Routing and endpoint mapping are explained accurately | CodeZero provided a routing explanation; independent verification is pending | Blocked |
+| TC022 | URL building analysis | Flask repository opened | Ask about `url_for()`, endpoint mapping and URL building | URL building behaviour and errors are explained accurately | CodeZero provided an explanation; independent verification is pending | Blocked |
+| TC023 | Request and response handling follow-up | Flask repository opened | Ask a follow-up about request objects, HTTP methods and JSON responses | Follow-up information is relevant and consistent with source | CodeZero provided a response; independent verification is pending | Blocked |
+| TC024 | Middleware and request lifecycle follow-up | Flask repository opened | Ask a follow-up about middleware, request hooks and teardown | Middleware and lifecycle relationships are explained accurately | CodeZero provided a response; independent verification is pending | Blocked |
+| TC025 | Session management follow-up | Flask repository opened | Ask a follow-up about session storage, cookies and secret keys | Session-related details are explained accurately | CodeZero provided a response; independent verification is pending | Blocked |
+| TC026 | Flash messages analysis | Flask repository opened | Ask about `flash()` and `get_flashed_messages()`; inspect source | Flash message behaviour and session relationship are explained accurately | CodeZero provided an explanation; independent verification is pending | Blocked |
+
+## Status Notes
+
+- **Pass:** The observed behaviour was checked against the available evidence.
+- **Fail:** The observed behaviour did not meet the expected result.
+- **Blocked:** Execution or independent verification is incomplete.
+
+Blocked cases must be retested and updated when verification is possible.
