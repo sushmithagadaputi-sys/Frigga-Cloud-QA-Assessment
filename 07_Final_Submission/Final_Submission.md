@@ -37,7 +37,7 @@ The public assessment repository contains test documentation, test cases, covera
 | Component | Version / Details |
 |---|---|
 | Operating System | Windows 11 (64-bit) |
-| Visual Studio Code | 1.151.0 |
+| Visual Studio Code | 1.144.0 |
 | CodeZero Extension | 2.3.4 |
 | Extension Publisher | Frigga Labs |
 | Git | 2.55.0.windows.5 |
